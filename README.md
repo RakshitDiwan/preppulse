@@ -62,8 +62,8 @@
 
 ### 1. Clone the Repository
 ```bash
-git clone <your-repo-url>
-cd New_Project
+git clone https://github.com/RakshitDiwan/preppulse.git
+cd preppulse
 ```
 
 ### 2. Run the Backend (Django)
